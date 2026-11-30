@@ -12,7 +12,7 @@ export const BUNDLED_SOMISA_DATA: {
 } = {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-11-30T13:15:51.613Z",
+  "exportDate": "2026-11-30T14:32:43.996Z",
   "totalGames": 12,
   "roster": [
     {
