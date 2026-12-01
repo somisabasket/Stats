@@ -12,7 +12,7 @@ export const BUNDLED_SOMISA_DATA: {
 } = {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:29:47.072Z",
+  "exportDate": "2026-12-01T16:32:01.105Z",
   "totalGames": 12,
   "roster": [
     {
@@ -2054,7 +2054,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_enrvuy",
       "title": "ESTUDIANTES (La Plata) vs NAUTICO (Zarate)",
-      "date": "2026-12-09",
+      "date": "2026-09-10",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "NAUTICO (Zarate)",
@@ -4740,7 +4740,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_ba27v9",
       "title": "ESTUDIANTES (La Plata) vs RIBERAS DEL PARANA (Villa Constitución)",
-      "date": "2026-12-01",
+      "date": "2026-12-14",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "RIBERAS DEL PARANA (Villa Constitución)",
