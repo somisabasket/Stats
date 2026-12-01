@@ -12,7 +12,7 @@ export const BUNDLED_SOMISA_DATA: {
 } = {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:22:47.645Z",
+  "exportDate": "2026-12-01T16:25:00.434Z",
   "totalGames": 12,
   "roster": [
     {
@@ -159,7 +159,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_4kqbcz",
       "title": "SACACHISPAS (Villa Constitucion) vs ESTUDIANTES (La Plata)",
-      "date": "2026-12-01",
+      "date": "2026-09-04",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "SACACHISPAS (Villa Constitucion)",
       "teamBName": "ESTUDIANTES (La Plata)",
