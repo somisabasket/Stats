@@ -12,7 +12,7 @@ export const BUNDLED_SOMISA_DATA: {
 } = {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:34:18.555Z",
+  "exportDate": "2026-12-01T16:35:25.718Z",
   "totalGames": 12,
   "roster": [
     {
@@ -472,7 +472,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_9nri8v",
       "title": "ESTUDIANTES (La Plata) vs SACACHISPAS (Villa Constitucion)",
-      "date": "2026-12-01",
+      "date": "2026-11-01",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "SACACHISPAS (Villa Constitucion)",
@@ -3636,7 +3636,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_tkgl59",
       "title": "ESTUDIANTES (La Plata) vs ATENAS (La Plata)",
-      "date": "2026-12-01",
+      "date": "2026-10-24",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "ATENAS (La Plata)",
@@ -4015,7 +4015,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_xcime5",
       "title": "NAUTICO (Zarate) vs ESTUDIANTES (La Plata)",
-      "date": "2026-10-01",
+      "date": "2026-10-30",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "NAUTICO (Zarate)",
       "teamBName": "ESTUDIANTES (La Plata)",
