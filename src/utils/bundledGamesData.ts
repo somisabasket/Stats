@@ -12,7 +12,7 @@ export const BUNDLED_SOMISA_DATA: {
 } = {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:35:25.718Z",
+  "exportDate": "2026-12-01T16:36:30.546Z",
   "totalGames": 12,
   "roster": [
     {
@@ -472,7 +472,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_9nri8v",
       "title": "ESTUDIANTES (La Plata) vs SACACHISPAS (Villa Constitucion)",
-      "date": "2026-11-01",
+      "date": "2026-10-16",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "SACACHISPAS (Villa Constitucion)",
@@ -3257,7 +3257,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_jz4v3k",
       "title": "RIBERAS DEL PARANA (Villa Constitución) vs ESTUDIANTES (La Plata)",
-      "date": "2026-12-01",
+      "date": "2026-10-02",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "RIBERAS DEL PARANA (Villa Constitución)",
       "teamBName": "ESTUDIANTES (La Plata)",
