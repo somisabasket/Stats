@@ -1,7 +1,7 @@
 {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:26:46.919Z",
+  "exportDate": "2026-12-01T16:29:42.749Z",
   "totalGames": 12,
   "roster": [
     {
@@ -1664,7 +1664,7 @@
     {
       "id": "scout_match_1796132802273_3q4b3e",
       "title": "ESTUDIANTES (La Plata) vs RACING (Olavarria)",
-      "date": "0001-09-01",
+      "date": "2026-11-29",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "RACING (Olavarria)",
@@ -2043,7 +2043,7 @@
     {
       "id": "scout_match_1796132802273_enrvuy",
       "title": "ESTUDIANTES (La Plata) vs NAUTICO (Zarate)",
-      "date": "2026-12-01",
+      "date": "2026-12-11",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "NAUTICO (Zarate)",
