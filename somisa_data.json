@@ -1,7 +1,7 @@
 {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:32:01.105Z",
+  "exportDate": "2026-12-01T16:33:04.946Z",
   "totalGames": 12,
   "roster": [
     {
@@ -4729,7 +4729,7 @@
     {
       "id": "scout_match_1796132802273_ba27v9",
       "title": "ESTUDIANTES (La Plata) vs RIBERAS DEL PARANA (Villa Constitución)",
-      "date": "2026-12-14",
+      "date": "2026-11-14",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "RIBERAS DEL PARANA (Villa Constitución)",
