@@ -12,7 +12,7 @@ export const BUNDLED_SOMISA_DATA: {
 } = {
   "appName": "Club SOMISA Básquetbol",
   "version": "4.0.0",
-  "exportDate": "2026-12-01T16:36:30.546Z",
+  "exportDate": "2026-12-01T16:37:37.183Z",
   "totalGames": 12,
   "roster": [
     {
@@ -2466,7 +2466,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_2btsxb",
       "title": "ESTUDIANTES (La Plata) vs RACING (Olavarria)",
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "RACING (Olavarria)",
@@ -2845,7 +2845,7 @@ export const BUNDLED_SOMISA_DATA: {
     {
       "id": "scout_match_1796132802273_oao9x8",
       "title": "ESTUDIANTES (La Plata) vs DEFENSORES UNIDOS (Zarate)",
-      "date": "2026-12-01",
+      "date": "2026-09-25",
       "competition": "LIGA PCIAL FBB (Masculino 2026)",
       "teamAName": "ESTUDIANTES (La Plata)",
       "teamBName": "DEFENSORES UNIDOS (Zarate)",
